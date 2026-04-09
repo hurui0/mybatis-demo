@@ -1,0 +1,14 @@
+# 在项⽬根⽬录创建.gitignore⽂件
+# 忽略IDE配置
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+# 忽略编译后的⽂件
+target/
+*.class
+# 忽略⽇志
+*.log
+# 忽略配置⽂件（如果有密码）
+# application-dev.properties
